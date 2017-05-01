@@ -1,1 +1,1 @@
-Welcome to the enjoy-diving wiki!
+## 개발관련 가이드 및 기술적 내용 정리

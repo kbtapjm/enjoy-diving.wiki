@@ -2,4 +2,6 @@
 
 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 
+[JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/?rdfrom=http%3A%2F%2Fdocs.jquery.com%2Fmw%2Findex.php%3Ftitle%3DJQuery_Core_Style_Guidelines%26redirect%3Dno)
+
 
